@@ -20,8 +20,8 @@ const Cantact = () => {
     <h2>Contact Us</h2>
     <div className="contact-details">
       <p>Address: 123 Foodie Street, Flavor Town, FL 12345</p>
-      <p>Phone: (123) 456-7890</p>
-      <p>Email: info@foodieplace.com</p>
+      <p>Phone: 01100386004</p>
+      <p>Email: moamrmousa333@gmail.com</p>
       <div className="social-media-icons">
         <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
           <FaFacebook />
